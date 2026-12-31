@@ -1,6 +1,4 @@
-import { CORE_CONCEPTS } from "../data.js";
-
-function CoreConcept({ image, title, description }) {
+export default function CoreConcept({ image, title, description }) {
   return (
     <li>
       <img src={image} alt={title} />
